@@ -1,0 +1,31 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap');
+@import "tailwindcss";
+
+@theme {
+  --font-sans: "Inter", ui-sans-serif, system-ui, sans-serif;
+  --color-brand: #3b82f6;
+}
+
+@layer base {
+  body {
+    @apply font-sans antialiased bg-slate-50 text-slate-900;
+  }
+}
+
+@layer components {
+  .glass {
+    @apply bg-white/80 backdrop-blur-md;
+  }
+  
+  .chat-bubble-user {
+    @apply bg-blue-600 text-white rounded-[18px] rounded-br-[2px] shadow-sm;
+  }
+  
+  .chat-bubble-persona {
+    @apply bg-slate-200 text-slate-800 rounded-[18px] rounded-bl-[2px] shadow-sm;
+  }
+  
+  .suggestion-card {
+    @apply transition-all duration-200 border border-slate-200 bg-white rounded-lg p-4 shadow-sm hover:border-blue-500 hover:bg-blue-50 cursor-pointer;
+  }
+}

@@ -1,0 +1,8 @@
+{
+  "name": "aca2",
+  "description": "A clever chat assistant that helps you craft the perfect responses for any social situation, using AI to architect the perfect contextual intelligence.",
+  "requestFramePermissions": [
+    "microphone"
+  ],
+  "majorCapabilities": []
+}
